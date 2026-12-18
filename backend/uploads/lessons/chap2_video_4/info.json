@@ -1,0 +1,153 @@
+{
+  "node_id": 18,
+  "title": "Gọi món: Đặt đồ uống tại quán Cafe",
+  "scenario_context": "Ngồi vào bàn, ba người lần lượt gọi cà phê, nước ép, trà và xin thêm nước lọc từ nhân viên quán.",
+  "difficulty": "N5",
+  "duration_seconds": 28,
+  "sentences": [
+    {
+      "order_index": 1,
+      "speaker": "Nhân viên",
+      "japanese_text": "ご注文はお決まりですか。",
+      "furigana_text": "ごちゅうもんはおきまりですか。",
+      "romaji_text": "Gochuumon wa okimari desu ka.",
+      "vietnamese_text": "Quý khách đã chọn được món chưa ạ?",
+      "grammar_tip": "Câu hỏi chuẩn mực của nhân viên khi đến nhận order.",
+      "audio_file": "audio_1.mp3",
+      "start_time": 0.5,
+      "end_time": 2.7
+    },
+    {
+      "order_index": 2,
+      "speaker": "Tanaka",
+      "japanese_text": "はい、コーヒーをください。",
+      "furigana_text": "はい、コーヒーをください。",
+      "romaji_text": "Hai, koohii wo kudasai.",
+      "vietnamese_text": "Vâng, cho tôi một ly cà phê.",
+      "grammar_tip": "Mẫu '[Món] をください' đơn giản, dùng được ở mọi quán.",
+      "audio_file": "audio_2.mp3",
+      "start_time": 3.0,
+      "end_time": 4.9
+    },
+    {
+      "order_index": 3,
+      "speaker": "Nhân viên",
+      "japanese_text": "かしこまりました。",
+      "furigana_text": "かしこまりました。",
+      "romaji_text": "Kashikomarimashita.",
+      "vietnamese_text": "Vâng, tôi đã ghi nhận ạ.",
+      "grammar_tip": "Cách đáp cực kỳ lịch sự của nhân viên Nhật Bản.",
+      "audio_file": "audio_3.mp3",
+      "start_time": 5.2,
+      "end_time": 6.5
+    },
+    {
+      "order_index": 4,
+      "speaker": "Yuki",
+      "japanese_text": "ジュースをお願いします。",
+      "furigana_text": "ジュースをおねがいします。",
+      "romaji_text": "Juusu wo onegaishimasu.",
+      "vietnamese_text": "Cho em một ly nước ép ạ.",
+      "grammar_tip": "Mẫu '[Món] をお願いします' lịch sự hơn 'ください' một chút.",
+      "audio_file": "audio_4.mp3",
+      "start_time": 6.8,
+      "end_time": 8.9
+    },
+    {
+      "order_index": 5,
+      "speaker": "Nhân viên",
+      "japanese_text": "はい、お客様は？",
+      "furigana_text": "はい、おきゃくさまは？",
+      "romaji_text": "Hai, okyakusama wa?",
+      "vietnamese_text": "Vâng, còn quý khách đây ạ?",
+      "grammar_tip": "Cách nhân viên hỏi tiếp người ngồi cạnh.",
+      "audio_file": "audio_5.mp3",
+      "start_time": 9.2,
+      "end_time": 10.9
+    },
+    {
+      "order_index": 6,
+      "speaker": "Aoi",
+      "japanese_text": "私はお茶にします。",
+      "furigana_text": "わたしはおちゃにします。",
+      "romaji_text": "Watashi wa ocha ni shimasu.",
+      "vietnamese_text": "Tôi chọn trà ạ.",
+      "grammar_tip": "Mẫu '[Món] にします' diễn tả quyết định chọn món rất tự nhiên.",
+      "audio_file": "audio_6.mp3",
+      "start_time": 11.2,
+      "end_time": 13.8
+    },
+    {
+      "order_index": 7,
+      "speaker": "Tanaka",
+      "japanese_text": "すみません、水はありますか。",
+      "furigana_text": "すみません、みずはありますか。",
+      "romaji_text": "Sumimasen, mizu wa arimasu ka.",
+      "vietnamese_text": "Xin lỗi, ở đây có nước lọc không ạ?",
+      "grammar_tip": "Mẫu '[Thứ cần hỏi] はありますか' dùng khi hỏi quán có sẵn không.",
+      "audio_file": "audio_7.mp3",
+      "start_time": 14.1,
+      "end_time": 17.8
+    },
+    {
+      "order_index": 8,
+      "speaker": "Nhân viên",
+      "japanese_text": "はい、あります。",
+      "furigana_text": "はい、あります。",
+      "romaji_text": "Hai, arimasu.",
+      "vietnamese_text": "Vâng, có ạ.",
+      "grammar_tip": "Đáp lại xác nhận có sẵn.",
+      "audio_file": "audio_8.mp3",
+      "start_time": 18.1,
+      "end_time": 19.5
+    },
+    {
+      "order_index": 9,
+      "speaker": "Tanaka",
+      "japanese_text": "じゃあ、水もお願いします。",
+      "furigana_text": "じゃあ、みずもおねがいします。",
+      "romaji_text": "Jaa, mizu mo onegaishimasu.",
+      "vietnamese_text": "Vậy cho tôi thêm nước lọc nữa nhé.",
+      "grammar_tip": "Dùng trợ từ 'も' (cũng/thêm) khi gọi bổ sung.",
+      "audio_file": "audio_9.mp3",
+      "start_time": 19.8,
+      "end_time": 22.7
+    },
+    {
+      "order_index": 10,
+      "speaker": "Nhân viên",
+      "japanese_text": "かしこまりました。",
+      "furigana_text": "かしこまりました。",
+      "romaji_text": "Kashikomarimashita.",
+      "vietnamese_text": "Vâng, tôi hiểu rồi ạ.",
+      "grammar_tip": "Xác nhận lại yêu cầu của khách.",
+      "audio_file": "audio_10.mp3",
+      "start_time": 23.0,
+      "end_time": 24.3
+    },
+    {
+      "order_index": 11,
+      "speaker": "Nhân viên",
+      "japanese_text": "少々お待ちください。",
+      "furigana_text": "しょうしょうおまちください。",
+      "romaji_text": "Shoushou omachi kudasai.",
+      "vietnamese_text": "Xin quý khách vui lòng đợi một lát.",
+      "grammar_tip": "Câu nói quen thuộc của nhân viên trước khi quay đi pha chế.",
+      "audio_file": "audio_11.mp3",
+      "start_time": 24.6,
+      "end_time": 26.3
+    },
+    {
+      "order_index": 12,
+      "speaker": "Aoi",
+      "japanese_text": "ありがとうございます。",
+      "furigana_text": "ありがとうございます。",
+      "romaji_text": "Arigatou gozaimasu.",
+      "vietnamese_text": "Cảm ơn ạ.",
+      "grammar_tip": "Cảm ơn nhân viên lịch sự.",
+      "audio_file": "audio_12.mp3",
+      "start_time": 26.6,
+      "end_time": 27.9
+    }
+  ]
+}

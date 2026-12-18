@@ -1,0 +1,40 @@
+# Environment & Secrets
+.env
+.env.*
+!.env.example
+backend/.env
+ai_server/.env
+frontend/.env
+
+# Databases & Backups
+*.db
+*.db-wal
+*.db-shm
+*.db-journal
+*.db.*backup*
+*.sqlite
+*.sqlite3
+
+# Python
+__pycache__/
+*.py[cod]
+venv/
+.venv/
+.pytest_cache/
+
+# Node / Expo
+node_modules/
+.expo/
+frontend/.expo/
+frontend/dist/
+frontend/web-build/
+
+# User Runtime Uploads, Temp Audio & Backups
+*.bak
+backend/uploads/audio/*
+!backend/uploads/audio/.gitkeep
+backend/data/temp_align/*
+ai_server/data/temp_audio/*
+uploads/*
+out.txt
+Đã

@@ -1,0 +1,129 @@
+{
+  "node_id": 13,
+  "title": "Hỏi giờ: Hẹn nhau 3 giờ ở quán Cafe",
+  "scenario_context": "Tanaka rủ Aoi và Yuki chiều nay ra quán cafe cùng viết đơn đăng ký câu lạc bộ và thống nhất giờ hẹn.",
+  "difficulty": "N5",
+  "duration_seconds": 25,
+  "sentences": [
+    {
+      "order_index": 1,
+      "speaker": "Tanaka",
+      "japanese_text": "今日の午後、二人とも時間がありますか。",
+      "furigana_text": "きょうのごご、ふたりともじかんがありますか。",
+      "romaji_text": "Kyou no gogo, futari tomo jikan ga arimasu ka.",
+      "vietnamese_text": "Chiều nay hai bạn có thời gian không?",
+      "grammar_tip": "Cụm '時間がありますか' dùng để hỏi ai đó có rảnh không.",
+      "audio_file": "audio_1.mp3",
+      "start_time": 0.5,
+      "end_time": 3.9
+    },
+    {
+      "order_index": 2,
+      "speaker": "Aoi",
+      "japanese_text": "はい、あります。",
+      "furigana_text": "はい、あります。",
+      "romaji_text": "Hai, arimasu.",
+      "vietnamese_text": "Vâng, em có ạ.",
+      "grammar_tip": "Cách trả lời xác nhận ngắn gọn, lịch sự.",
+      "audio_file": "audio_2.mp3",
+      "start_time": 4.2,
+      "end_time": 6.7
+    },
+    {
+      "order_index": 3,
+      "speaker": "Tanaka",
+      "japanese_text": "一緒にカフェに行きませんか。",
+      "furigana_text": "いっしょにカフェにいきませんか。",
+      "romaji_text": "Issho ni kafe ni ikimasen ka.",
+      "vietnamese_text": "Cùng đi quán cafe nhé?",
+      "grammar_tip": "Mẫu rủ đi đâu đó: '[Địa điểm] に行きませんか'.",
+      "audio_file": "audio_3.mp3",
+      "start_time": 7.0,
+      "end_time": 9.3
+    },
+    {
+      "order_index": 4,
+      "speaker": "Yuki",
+      "japanese_text": "いいですね！",
+      "furigana_text": "いいですね！",
+      "romaji_text": "Ii desu ne!",
+      "vietnamese_text": "Hay quá!",
+      "grammar_tip": "Bày tỏ sự đồng tình vui vẻ.",
+      "audio_file": "audio_4.mp3",
+      "start_time": 9.6,
+      "end_time": 10.7
+    },
+    {
+      "order_index": 5,
+      "speaker": "Tanaka",
+      "japanese_text": "サークルの申し込みを書きましょう。",
+      "furigana_text": "サークルのもうしこみをかきましょう。",
+      "romaji_text": "Saakuru no moushikomi wo kakimashou.",
+      "vietnamese_text": "Cùng viết đơn đăng ký câu lạc bộ nhé.",
+      "grammar_tip": "Từ '申し込み' nghĩa là đơn/thủ tục đăng ký.",
+      "audio_file": "audio_5.mp3",
+      "start_time": 11.0,
+      "end_time": 13.9
+    },
+    {
+      "order_index": 6,
+      "speaker": "Aoi",
+      "japanese_text": "いつ行きますか。",
+      "furigana_text": "いついきますか。",
+      "romaji_text": "Itsu ikimasu ka.",
+      "vietnamese_text": "Khi nào chúng ta đi ạ?",
+      "grammar_tip": "Từ hỏi 'いつ' dùng để hỏi thời điểm.",
+      "audio_file": "audio_6.mp3",
+      "start_time": 14.2,
+      "end_time": 16.7
+    },
+    {
+      "order_index": 7,
+      "speaker": "Tanaka",
+      "japanese_text": "3時はどうですか。",
+      "furigana_text": "さんじはどうですか。",
+      "romaji_text": "San-ji wa dou desu ka.",
+      "vietnamese_text": "3 giờ có được không?",
+      "grammar_tip": "Mẫu '[Thời gian] はどうですか' dùng để đề xuất giờ hẹn.",
+      "audio_file": "audio_7.mp3",
+      "start_time": 17.0,
+      "end_time": 18.8
+    },
+    {
+      "order_index": 8,
+      "speaker": "Aoi",
+      "japanese_text": "はい、大丈夫です。",
+      "furigana_text": "はい、だいじょうぶです。",
+      "romaji_text": "Hai, daijoubu desu.",
+      "vietnamese_text": "Vâng, được ạ.",
+      "grammar_tip": "'大丈夫です' ở đây mang nghĩa 'tôi ổn / giờ đó phù hợp'.",
+      "audio_file": "audio_8.mp3",
+      "start_time": 19.1,
+      "end_time": 21.2
+    },
+    {
+      "order_index": 9,
+      "speaker": "Yuki",
+      "japanese_text": "私も大丈夫です。",
+      "furigana_text": "わたしもだいじょうぶです。",
+      "romaji_text": "Watashi mo daijoubu desu.",
+      "vietnamese_text": "Em cũng được ạ.",
+      "grammar_tip": "Trợ từ 'も' mang nghĩa 'cũng'.",
+      "audio_file": "audio_9.mp3",
+      "start_time": 21.5,
+      "end_time": 24.3
+    },
+    {
+      "order_index": 10,
+      "speaker": "Tanaka",
+      "japanese_text": "じゃあ、3時にカフェで会いましょう。",
+      "furigana_text": "じゃあ、さんじにカフェであいましょう。",
+      "romaji_text": "Jaa, san-ji ni kafe de aimashou.",
+      "vietnamese_text": "Vậy 3 giờ gặp nhau ở quán cafe nhé.",
+      "grammar_tip": "Trợ từ 'に' đi với giờ cụ thể, 'で' đi với nơi diễn ra hành động.",
+      "audio_file": "audio_10.mp3",
+      "start_time": 24.6,
+      "end_time": 27.6
+    }
+  ]
+}

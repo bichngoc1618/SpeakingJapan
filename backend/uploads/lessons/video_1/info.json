@@ -1,0 +1,43 @@
+{
+  "node_id": 1,
+  "title": "Chào hỏi: Cuộc gặp gỡ đầu tiên",
+  "scenario_context": "Du học sinh Aoi vừa chuyển đến Tokyo, bước ra hành lang chung cư và gặp bà cụ hàng xóm hiền hậu.",
+  "difficulty": "N5",
+  "duration_seconds": 10,
+  "sentences": [
+    {
+      "order_index": 1,
+      "speaker": "Aoi (Du học sinh)",
+      "japanese_text": "こんにちは。",
+      "furigana_text": "こんにちは。",
+      "romaji_text": "Konnichiwa.",
+      "vietnamese_text": "Chào buổi chiều ạ.",
+      "grammar_tip": "Lời chào tiêu chuẩn vào ban ngày khi gặp hàng xóm hoặc người lớn tuổi.",
+      "original_filename": "audio 1.mp3",
+      "audio_file": "audio_1.mp3",
+      "transcription_confidence": 0.99,
+      "review_status": "APPROVED",
+      "start_time": 4.366,
+      "end_time": 6.186,
+      "alignment_confidence": 1.0,
+      "alignment_status": "ALIGNED"
+    },
+    {
+      "order_index": 2,
+      "speaker": "Bà hàng xóm (Cụ bà)",
+      "japanese_text": "こんにちは。",
+      "furigana_text": "こんにちは。",
+      "romaji_text": "Konnichiwa.",
+      "vietnamese_text": "Chào cháu nhé.",
+      "grammar_tip": "Người Nhật đáp lại lời chào lịch thiệp bằng cùng câu 'こんにちは'.",
+      "original_filename": "audio 2.mp3",
+      "audio_file": "audio_2.mp3",
+      "transcription_confidence": 0.99,
+      "review_status": "APPROVED",
+      "start_time": 6.865,
+      "end_time": 7.885,
+      "alignment_confidence": 0.9999,
+      "alignment_status": "ALIGNED"
+    }
+  ]
+}

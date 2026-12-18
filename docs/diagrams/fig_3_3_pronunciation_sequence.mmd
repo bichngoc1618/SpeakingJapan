@@ -1,0 +1,33 @@
+sequenceDiagram
+    autonumber
+    actor U as Người học (Learner)
+    participant UI as VideoShadowingScreen (Expo Client)
+    participant API as FastAPI (/api/v1/speaking & /gamification)
+    participant PE as PronunciationEngine (ONNX + Whisper + Praat)
+    participant DB as SQLite WAL (learn_speak.db)
+    participant VRM as PersistentVRMHost (3D Amai / Mika)
+
+    U->>UI: Thu âm câu thoại (Shadowing & Tự nhớ Phản xạ)
+    UI->>API: POST /api/v1/speaking/evaluate-fast (audio_file, sentence_id)
+    API->>PE: AudioPreprocessor.process_audio() (Chuẩn hóa 16kHz PCM WAV)
+    par Xử lý song song trên ThreadPoolExecutor (CPU)
+        PE->>PE: SpeechRecognizer.transcribe() (Faster-Whisper CTranslate2)
+    and
+        PE->>PE: PronunciationScorer.score() (Pronunciada ZIPA ONNX)
+    end
+    PE->>PE: TextAudioAligner (SudachiPy) + JapanesePhoneticAnalyzer (F0, nPVI)
+    PE-->>API: Điểm tổng, accuracy, fluency, rhythm, pitch, words_feedback
+    API->>DB: INSERT INTO user_speaking_records (lưu điểm & lỗi từng từ)
+    API-->>UI: SpeechEvaluationResponse (overall_score, words_feedback, ai_advice)
+
+    alt Hoàn thành tất cả câu (Shadowing >= 65% & Tự Phản Xạ >= 60%)
+        UI->>API: POST /api/v1/gamification/complete-lesson-video (node_id)
+        API->>DB: UPSERT user_node_progress + INSERT xp_ledger (chống cộng trùng)
+        API->>DB: UPDATE users (total_xp, available_xp, total_stars, streak_days)
+        API->>DB: INSERT mission_events & UPDATE user_missions / daily_quest_progress
+        API-->>UI: CompleteLessonResponse (delta_xp_awarded, stars_earned, streak_result)
+        UI->>VRM: Kích hoạt CompletionCelebration & biểu cảm chúc mừng 3D VRM
+        VRM-->>U: Hiển thị Amai/Mika chúc mừng, hiệu ứng mùa & cộng XP/Sao
+    else Điểm câu chưa đạt ngưỡng (< 60% ở giai đoạn Phản xạ)
+        UI-->>U: Giữ sáng các từ đã nhớ đúng, mở gợi ý chữ đầu để tự tái tạo lại
+    end

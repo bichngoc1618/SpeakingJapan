@@ -1,0 +1,482 @@
+{
+  "video 1": {
+    "video_duration": 10.0078125,
+    "alignments": [
+      {
+        "original_filename": "audio 1.mp3",
+        "audio_duration": 1.82,
+        "start_time": 4.366,
+        "end_time": 6.186,
+        "confidence": 1.0,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 2.mp3",
+        "audio_duration": 1.02,
+        "start_time": 6.865,
+        "end_time": 7.885,
+        "confidence": 0.9999,
+        "status": "ALIGNED"
+      }
+    ]
+  },
+  "video 2": {
+    "video_duration": 10.588,
+    "alignments": [
+      {
+        "original_filename": "audio 1.mp3",
+        "audio_duration": 1.82,
+        "start_time": 3.166,
+        "end_time": 4.986,
+        "confidence": 0.9342,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 2.mp3",
+        "audio_duration": 2.15,
+        "start_time": 4.599,
+        "end_time": 6.749,
+        "confidence": 0.9936,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 3.mp3",
+        "audio_duration": 2.3375,
+        "start_time": 6.766,
+        "end_time": 9.103,
+        "confidence": 0.5529,
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "original_filename": "audio 4.1.mp3",
+        "audio_duration": 2.3125,
+        "start_time": 8.199,
+        "end_time": 10.512,
+        "confidence": 0.564,
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "original_filename": "audio 4.2.mp3",
+        "audio_duration": 1.935625,
+        "start_time": 8.2,
+        "end_time": 10.136,
+        "confidence": 0.5395,
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "original_filename": "audio 4.3.mp3",
+        "audio_duration": 1.5875,
+        "start_time": 8.565,
+        "end_time": 10.152,
+        "confidence": 0.3142,
+        "status": "FAILED"
+      },
+      {
+        "original_filename": "audio 4.4.mp3",
+        "audio_duration": 1.82,
+        "start_time": 8.699,
+        "end_time": 10.519,
+        "confidence": 0.6086,
+        "status": "NEEDS_REVIEW"
+      }
+    ]
+  },
+  "video 3": {
+    "video_duration": 12.376,
+    "alignments": [
+      {
+        "original_filename": "audio 1.mp3",
+        "audio_duration": 0.825,
+        "start_time": 0.765,
+        "end_time": 1.59,
+        "confidence": 0.996,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 2.mp3",
+        "audio_duration": 1.4875,
+        "start_time": 2.048,
+        "end_time": 3.536,
+        "confidence": 0.3821,
+        "status": "FAILED"
+      },
+      {
+        "original_filename": "audio 3.mp3",
+        "audio_duration": 1.82,
+        "start_time": 3.632,
+        "end_time": 5.452,
+        "confidence": 0.9648,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 4.mp3",
+        "audio_duration": 1.375,
+        "start_time": 9.872,
+        "end_time": 11.247,
+        "confidence": 0.2717,
+        "status": "FAILED"
+      },
+      {
+        "original_filename": "audio 5.mp3",
+        "audio_duration": 2.3,
+        "start_time": 7.61,
+        "end_time": 9.91,
+        "confidence": 0.3907,
+        "status": "FAILED"
+      },
+      {
+        "original_filename": "audio 6.mp3",
+        "audio_duration": 1.1,
+        "start_time": 9.883,
+        "end_time": 10.983,
+        "confidence": 0.5253,
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "original_filename": "audio 7.mp3",
+        "audio_duration": 0.875,
+        "start_time": 11.398,
+        "end_time": 12.273,
+        "confidence": 0.9943,
+        "status": "ALIGNED"
+      }
+    ]
+  },
+  "video 4": {
+    "video_duration": 21.3389375,
+    "alignments": [
+      {
+        "original_filename": "audio 1.mp3",
+        "audio_duration": 1.23725,
+        "start_time": 3.067,
+        "end_time": 4.304,
+        "confidence": 0.9935,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 2.mp3",
+        "audio_duration": 1.9375,
+        "start_time": 4.366,
+        "end_time": 6.303,
+        "confidence": 0.6037,
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "original_filename": "audio 3.mp3",
+        "audio_duration": 1.4268125,
+        "start_time": 6.067,
+        "end_time": 7.493,
+        "confidence": 0.8793,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 4.mp3",
+        "audio_duration": 2.725,
+        "start_time": 7.099,
+        "end_time": 9.824,
+        "confidence": 1.0,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 5.mp3",
+        "audio_duration": 2.823625,
+        "start_time": 10.9,
+        "end_time": 13.724,
+        "confidence": 0.9936,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 6.mp3",
+        "audio_duration": 3.325,
+        "start_time": 14.066,
+        "end_time": 17.391,
+        "confidence": 0.9978,
+        "status": "ALIGNED"
+      }
+    ]
+  },
+  "video 5": {
+    "video_duration": 26.8189375,
+    "alignments": [
+      {
+        "original_filename": "audio 1.mp3",
+        "audio_duration": 1.8059375,
+        "start_time": 2.167,
+        "end_time": 3.973,
+        "confidence": 0.9919,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 2.mp3",
+        "audio_duration": 1.347,
+        "start_time": 4.267,
+        "end_time": 5.614,
+        "confidence": 0.9949,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 3.mp3",
+        "audio_duration": 1.538,
+        "start_time": 7.098,
+        "end_time": 8.636,
+        "confidence": 0.992,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 4.mp3",
+        "audio_duration": 1.2,
+        "start_time": 10.565,
+        "end_time": 11.765,
+        "confidence": 0.9997,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 5.mp3",
+        "audio_duration": 1.82,
+        "start_time": 13.666,
+        "end_time": 15.486,
+        "confidence": 0.9924,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 6.mp3",
+        "audio_duration": 1.82,
+        "start_time": 15.499,
+        "end_time": 17.319,
+        "confidence": 0.6478,
+        "status": "NEEDS_REVIEW"
+      },
+      {
+        "original_filename": "audio 7.mp3",
+        "audio_duration": 1.82,
+        "start_time": 16.366,
+        "end_time": 18.186,
+        "confidence": 0.9954,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 8.mp3",
+        "audio_duration": 1.0,
+        "start_time": 19.998,
+        "end_time": 20.998,
+        "confidence": 0.999,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 9.mp3",
+        "audio_duration": 0.925,
+        "start_time": 21.898,
+        "end_time": 22.823,
+        "confidence": 0.9997,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 10.mp3",
+        "audio_duration": 1.5875,
+        "start_time": 22.691,
+        "end_time": 24.278,
+        "confidence": 0.2526,
+        "status": "FAILED"
+      },
+      {
+        "original_filename": "audio 11.mp3",
+        "audio_duration": 2.3375,
+        "start_time": 24.399,
+        "end_time": 26.736,
+        "confidence": 0.9913,
+        "status": "ALIGNED"
+      }
+    ]
+  },
+  "video 6": {
+    "video_duration": 18.715,
+    "alignments": [
+      {
+        "original_filename": "audio2.mp3",
+        "audio_duration": 0.8375,
+        "start_time": 4.243,
+        "end_time": 5.081,
+        "confidence": 0.3252,
+        "status": "FAILED"
+      },
+      {
+        "original_filename": "audio 1.mp3",
+        "audio_duration": 2.9625,
+        "start_time": 0.166,
+        "end_time": 3.128,
+        "confidence": 0.9993,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 3.mp3",
+        "audio_duration": 1.3625,
+        "start_time": 5.298,
+        "end_time": 6.661,
+        "confidence": 0.9763,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 4.mp3",
+        "audio_duration": 0.9875,
+        "start_time": 11.465,
+        "end_time": 12.452,
+        "confidence": 0.9999,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 5.mp3",
+        "audio_duration": 1.3,
+        "start_time": 12.331,
+        "end_time": 13.631,
+        "confidence": 0.9877,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 6.mp3",
+        "audio_duration": 1.89575,
+        "start_time": 15.133,
+        "end_time": 17.029,
+        "confidence": 1.0,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 7.mp3",
+        "audio_duration": 1.1625,
+        "start_time": 17.265,
+        "end_time": 18.427,
+        "confidence": 0.9786,
+        "status": "ALIGNED"
+      }
+    ]
+  },
+  "video 7": {
+    "video_duration": 21.478,
+    "alignments": [
+      {
+        "original_filename": "audio 1.mp3",
+        "audio_duration": 3.048,
+        "start_time": 4.9,
+        "end_time": 7.948,
+        "confidence": 1.0,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 2.mp3",
+        "audio_duration": 1.872,
+        "start_time": 11.067,
+        "end_time": 12.939,
+        "confidence": 0.9964,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 3.mp3",
+        "audio_duration": 1.872,
+        "start_time": 12.967,
+        "end_time": 14.839,
+        "confidence": 0.9791,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 4.mp3",
+        "audio_duration": 2.184,
+        "start_time": 14.733,
+        "end_time": 16.917,
+        "confidence": 1.0,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 5.mp3",
+        "audio_duration": 1.896,
+        "start_time": 16.933,
+        "end_time": 18.829,
+        "confidence": 0.8685,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 6.mp3",
+        "audio_duration": 1.872,
+        "start_time": 18.3,
+        "end_time": 20.172,
+        "confidence": 0.9785,
+        "status": "ALIGNED"
+      }
+    ]
+  },
+  "video 8": {
+    "video_duration": 23.103875,
+    "alignments": [
+      {
+        "original_filename": "audio 1.mp3",
+        "audio_duration": 2.592,
+        "start_time": 0.0,
+        "end_time": 2.592,
+        "confidence": 0.9636,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 2.mp3",
+        "audio_duration": 2.376,
+        "start_time": 2.233,
+        "end_time": 4.609,
+        "confidence": 0.9959,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 3.mp3",
+        "audio_duration": 2.688,
+        "start_time": 4.633,
+        "end_time": 7.321,
+        "confidence": 0.8603,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 4.mp3",
+        "audio_duration": 3.096,
+        "start_time": 6.767,
+        "end_time": 9.863,
+        "confidence": 0.7497,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 5.mp3",
+        "audio_duration": 2.28,
+        "start_time": 8.9,
+        "end_time": 11.18,
+        "confidence": 0.9682,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 6.mp3",
+        "audio_duration": 1.896,
+        "start_time": 13.767,
+        "end_time": 15.663,
+        "confidence": 0.8378,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 7.mp3",
+        "audio_duration": 3.432,
+        "start_time": 14.867,
+        "end_time": 18.299,
+        "confidence": 0.9879,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 8.mp3",
+        "audio_duration": 2.016,
+        "start_time": 18.5,
+        "end_time": 20.516,
+        "confidence": 0.9963,
+        "status": "ALIGNED"
+      },
+      {
+        "original_filename": "audio 9.mp3",
+        "audio_duration": 2.544,
+        "start_time": 20.533,
+        "end_time": 23.077,
+        "confidence": 0.9955,
+        "status": "ALIGNED"
+      }
+    ]
+  }
+}

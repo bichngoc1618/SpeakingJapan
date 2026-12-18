@@ -1,0 +1,217 @@
+erDiagram
+    users {
+        int id PK
+        varchar username UK
+        varchar email UK
+        varchar hashed_password
+        int streak_days
+        int streak_shields
+        int total_xp
+        int available_xp
+        int total_stars
+        int level
+        int bond_points
+        varchar companion_id
+    }
+    stages {
+        int id PK
+        int order_index UK
+        varchar title
+        varchar banner_color
+    }
+    journey_nodes {
+        int id PK
+        int stage_id FK
+        int order_index
+        varchar title
+        varchar node_type
+        int xp_reward
+        int source_lesson_id
+    }
+    user_node_progress {
+        int id PK
+        int user_id FK
+        int node_id FK
+        boolean is_unlocked
+        boolean is_completed
+        int stars_earned
+        float high_score
+    }
+    video_lessons {
+        int id PK
+        int node_id FK
+        int stage_id
+        varchar title
+        varchar video_url
+        int duration_seconds
+    }
+    subtitle_sentences {
+        int id PK
+        int lesson_id FK
+        int order_index
+        float start_time
+        float end_time
+        varchar japanese_text
+        varchar furigana_text
+        varchar romaji_text
+        varchar vietnamese_text
+        varchar alignment_status
+    }
+    user_speaking_records {
+        int id PK
+        int user_id FK
+        int sentence_id FK
+        varchar transcribed_text
+        float accuracy_score
+        float fluency_score
+        float pitch_score
+        float rhythm_score
+        float overall_score
+        text word_feedback_json
+    }
+    node_conversation_scripts {
+        int id PK
+        int node_id FK
+        varchar node_type
+        varchar scenario_title
+        text turns_json
+    }
+    ai_speaking_sessions {
+        int id PK
+        int user_id FK
+        int node_id
+        varchar status
+        int total_targets
+        int mastered_count
+        int xp_earned
+        int stars_earned
+    }
+    ai_speaking_attempts {
+        int id PK
+        int session_id FK
+        int turn_index
+        text user_transcript
+        varchar evaluation_status
+        text ai_reply_jp
+    }
+    user_hint_wallets {
+        int id PK
+        int user_id FK
+        int daily_free_remaining
+        int purchased_hints
+    }
+    word_dictionary_cache {
+        int id PK
+        varchar lookup_key UK
+        varchar word_surface
+        varchar reading_kana
+        varchar meaning_vi
+        varchar source
+    }
+    user_noted_words {
+        int id PK
+        int user_id FK
+        int source_sentence_id FK
+        varchar word_surface
+        varchar meaning_vi
+        int review_level
+        datetime next_review_at
+    }
+    user_saved_sentences {
+        int id PK
+        int user_id FK
+        int sentence_id FK
+        text japanese_text
+        text vietnamese_text
+        int review_level
+        datetime next_review_at
+    }
+    xp_ledger {
+        int id PK
+        int user_id FK
+        varchar activity_id
+        varchar xp_type
+        int amount
+        varchar transaction_id UK
+    }
+    shop_items {
+        int id PK
+        varchar code UK
+        varchar name
+        varchar category
+        int price_xp
+        varchar character_type
+    }
+    user_inventory {
+        int id PK
+        int user_id FK
+        int item_id FK
+        boolean is_equipped
+    }
+    shop_transactions {
+        int id PK
+        int user_id FK
+        int item_id FK
+        int price_xp
+        varchar transaction_id UK
+    }
+    mission_templates {
+        int id PK
+        varchar template_key UK
+        varchar period_type
+        int target_value
+        int reward_xp
+        int reward_stars
+    }
+    mission_periods {
+        int id PK
+        int user_id FK
+        varchar period_type
+        varchar period_key
+    }
+    user_missions {
+        int id PK
+        int user_id FK
+        int mission_template_id FK
+        int period_id FK
+        int current_progress
+        varchar status
+    }
+    badges {
+        int id PK
+        varchar code UK
+        varchar title
+        int target_value
+    }
+    user_badges {
+        int id PK
+        int user_id FK
+        int badge_id FK
+    }
+
+    stages ||--o{ journey_nodes : "chua_26_ai"
+    journey_nodes ||--o| video_lessons : "gan_bai_video"
+    journey_nodes ||--o| node_conversation_scripts : "kich_ban_AI"
+    video_lessons ||--o{ subtitle_sentences : "gom_149_cau"
+    users ||--o{ user_node_progress : "tien_do_ai"
+    journey_nodes ||--o{ user_node_progress : "theo_doi"
+    users ||--o{ user_speaking_records : "lich_su_noi"
+    subtitle_sentences ||--o{ user_speaking_records : "cham_diem"
+    users ||--o{ ai_speaking_sessions : "hoi_thoai_AI"
+    ai_speaking_sessions ||--o{ ai_speaking_attempts : "luot_noi"
+    users ||--|| user_hint_wallets : "vi_goi_y"
+    users ||--o{ user_noted_words : "so_tay_tu"
+    subtitle_sentences ||--o{ user_noted_words : "ngu_canh_tu"
+    users ||--o{ user_saved_sentences : "so_tay_cau"
+    subtitle_sentences ||--o{ user_saved_sentences : "trich_cau"
+    users ||--o{ xp_ledger : "so_cai_XP"
+    users ||--o{ user_inventory : "so_huu_do"
+    shop_items ||--o{ user_inventory : "vat_pham"
+    users ||--o{ shop_transactions : "mua_sam"
+    shop_items ||--o{ shop_transactions : "giao_dich"
+    users ||--o{ mission_periods : "chu_ky_NV"
+    mission_templates ||--o{ user_missions : "mau_NV"
+    mission_periods ||--o{ user_missions : "tien_do_NV"
+    users ||--o{ user_missions : "thuc_hien_NV"
+    users ||--o{ user_badges : "dat_huy_hieu"
+    badges ||--o{ user_badges : "danh_hieu"

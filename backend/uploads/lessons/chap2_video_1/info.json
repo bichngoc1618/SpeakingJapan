@@ -1,0 +1,129 @@
+{
+  "node_id": 12,
+  "title": "Lời mời: Tham gia câu lạc bộ tình nguyện",
+  "scenario_context": "Anh Tanaka gặp Aoi và Yuki vào buổi sáng và rủ hai bạn cùng tham gia câu lạc bộ tình nguyện của trường.",
+  "difficulty": "N5",
+  "duration_seconds": 25,
+  "sentences": [
+    {
+      "order_index": 1,
+      "speaker": "Tanaka",
+      "japanese_text": "あ、アオイさん、ユキさん！",
+      "furigana_text": "あ、アオイさん、ユキさん！",
+      "romaji_text": "A, Aoi-san, Yuki-san!",
+      "vietnamese_text": "À, bạn Aoi, bạn Yuki!",
+      "grammar_tip": "Cách gọi tên bạn kèm 'さん' lịch sự khi bắt gặp ngoài đường.",
+      "audio_file": "audio_1.mp3",
+      "start_time": 0.5,
+      "end_time": 2.7
+    },
+    {
+      "order_index": 2,
+      "speaker": "Tanaka",
+      "japanese_text": "おはよう。",
+      "furigana_text": "おはよう。",
+      "romaji_text": "Ohayou.",
+      "vietnamese_text": "Chào buổi sáng.",
+      "grammar_tip": "Lời chào buổi sáng thân mật giữa bạn bè hoặc đàn anh với đàn em.",
+      "audio_file": "audio_2.mp3",
+      "start_time": 3.0,
+      "end_time": 3.9
+    },
+    {
+      "order_index": 3,
+      "speaker": "Aoi",
+      "japanese_text": "おはようございます、田中さん。",
+      "furigana_text": "おはようございます、たなかさん。",
+      "romaji_text": "Ohayou gozaimasu, Tanaka-san.",
+      "vietnamese_text": "Chào buổi sáng ạ, anh Tanaka.",
+      "grammar_tip": "Thêm 'ございます' để chào lịch sự với đàn anh/người lớn tuổi.",
+      "audio_file": "audio_3.mp3",
+      "start_time": 4.2,
+      "end_time": 7.7
+    },
+    {
+      "order_index": 4,
+      "speaker": "Yuki",
+      "japanese_text": "おはよう。",
+      "furigana_text": "おはよう。",
+      "romaji_text": "Ohayou.",
+      "vietnamese_text": "Chào buổi sáng.",
+      "grammar_tip": "Cách đáp lại lời chào buổi sáng ngắn gọn, tự nhiên.",
+      "audio_file": "audio_4.mp3",
+      "start_time": 8.0,
+      "end_time": 9.0
+    },
+    {
+      "order_index": 5,
+      "speaker": "Tanaka",
+      "japanese_text": "二人ともボランティアサークルに入りませんか。",
+      "furigana_text": "ふたりともボランティアサークルにはいりませんか。",
+      "romaji_text": "Futari tomo borantia saakuru ni hairimasen ka.",
+      "vietnamese_text": "Hai bạn có muốn tham gia câu lạc bộ tình nguyện không?",
+      "grammar_tip": "Mẫu '~ませんか' dùng để mời rủ một cách lịch sự.",
+      "audio_file": "audio_5.mp3",
+      "start_time": 9.3,
+      "end_time": 13.1
+    },
+    {
+      "order_index": 6,
+      "speaker": "Aoi",
+      "japanese_text": "ボランティアサークルですか？",
+      "furigana_text": "ボランティアサークルですか？",
+      "romaji_text": "Borantia saakuru desu ka?",
+      "vietnamese_text": "Câu lạc bộ tình nguyện ạ?",
+      "grammar_tip": "Lặp lại từ khóa + 'ですか？' để xác nhận lại thông tin vừa nghe.",
+      "audio_file": "audio_6.mp3",
+      "start_time": 13.4,
+      "end_time": 16.3
+    },
+    {
+      "order_index": 7,
+      "speaker": "Tanaka",
+      "japanese_text": "はい、友達がたくさんできますよ。",
+      "furigana_text": "はい、ともだちがたくさんできますよ。",
+      "romaji_text": "Hai, tomodachi ga takusan dekimasu yo.",
+      "vietnamese_text": "Đúng vậy, sẽ kết bạn được với nhiều người lắm đấy.",
+      "grammar_tip": "Cụm '友達ができる' nghĩa là kết bạn mới.",
+      "audio_file": "audio_7.mp3",
+      "start_time": 16.6,
+      "end_time": 19.5
+    },
+    {
+      "order_index": 8,
+      "speaker": "Yuki",
+      "japanese_text": "いいですね！",
+      "furigana_text": "いいですね！",
+      "romaji_text": "Ii desu ne!",
+      "vietnamese_text": "Hay quá nhỉ!",
+      "grammar_tip": "Câu phản hồi tích cực, hào hứng với lời đề nghị.",
+      "audio_file": "audio_8.mp3",
+      "start_time": 19.8,
+      "end_time": 20.9
+    },
+    {
+      "order_index": 9,
+      "speaker": "Aoi",
+      "japanese_text": "はい、入りたいです。",
+      "furigana_text": "はい、はいりたいです。",
+      "romaji_text": "Hai, hairitai desu.",
+      "vietnamese_text": "Vâng, em muốn tham gia ạ.",
+      "grammar_tip": "Đuôi '~たいです' diễn tả mong muốn của bản thân.",
+      "audio_file": "audio_9.mp3",
+      "start_time": 21.2,
+      "end_time": 24.0
+    },
+    {
+      "order_index": 10,
+      "speaker": "Tanaka",
+      "japanese_text": "じゃあ、一緒に参加登録しましょう。",
+      "furigana_text": "じゃあ、いっしょにさんかとうろくしましょう。",
+      "romaji_text": "Jaa, issho ni sanka touroku shimashou.",
+      "vietnamese_text": "Vậy chúng ta cùng đăng ký tham gia nhé.",
+      "grammar_tip": "Mẫu '~ましょう' dùng để đề xuất cùng nhau làm gì đó.",
+      "audio_file": "audio_10.mp3",
+      "start_time": 24.3,
+      "end_time": 27.7
+    }
+  ]
+}

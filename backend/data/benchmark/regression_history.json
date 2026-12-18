@@ -1,0 +1,510 @@
+[
+  {
+    "metadata": {
+      "model_version": "BORU-ZIPA-Whisper-v1.4",
+      "dataset_version": "BORU-JaVi-Bench-v1.0",
+      "score_version": "v4.0-calibrated",
+      "timestamp": "2026-11-25T12:24:46.062058",
+      "processing_time_total_sec": 16.98,
+      "latency_avg_ms": 1061.4,
+      "latency_p95_ms": 1549.6,
+      "ram_usage_mb": 380.0,
+      "vram_usage_mb": 0.0,
+      "is_regression": false,
+      "regression_warnings": []
+    },
+    "report": {
+      "dataset_version": "1.0.0",
+      "total_samples": 16,
+      "overall_pearson_r": 0.2442,
+      "overall_spearman_rho": 0.4559,
+      "overall_mae": 23.5,
+      "overall_rmse": 34.482,
+      "phoneme_error_rate": 32.2,
+      "word_error_rate": 72.86,
+      "expected_calibration_error": 0.1786,
+      "error_detection_metrics": {
+        "LONG_VOWEL": {
+          "error_type": "LONG_VOWEL",
+          "true_positives": 0,
+          "false_positives": 3,
+          "false_negatives": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0
+        },
+        "SOKUON": {
+          "error_type": "SOKUON",
+          "true_positives": 0,
+          "false_positives": 4,
+          "false_negatives": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0
+        },
+        "HATSUON": {
+          "error_type": "HATSUON",
+          "true_positives": 1,
+          "false_positives": 5,
+          "false_negatives": 0,
+          "precision": 0.167,
+          "recall": 1.0,
+          "f1_score": 0.286
+        },
+        "PITCH_ACCENT": {
+          "error_type": "PITCH_ACCENT",
+          "true_positives": 0,
+          "false_positives": 7,
+          "false_negatives": 0,
+          "precision": 0.0,
+          "recall": 1.0,
+          "f1_score": 0.0
+        },
+        "FLAT_PITCH": {
+          "error_type": "FLAT_PITCH",
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0
+        },
+        "CONSONANT_ERROR": {
+          "error_type": "CONSONANT_ERROR",
+          "true_positives": 1,
+          "false_positives": 5,
+          "false_negatives": 1,
+          "precision": 0.167,
+          "recall": 0.5,
+          "f1_score": 0.25
+        },
+        "RHYTHM_TOO_FAST": {
+          "error_type": "RHYTHM_TOO_FAST",
+          "true_positives": 1,
+          "false_positives": 8,
+          "false_negatives": 0,
+          "precision": 0.111,
+          "recall": 1.0,
+          "f1_score": 0.2
+        },
+        "UNNATURAL_PAUSE": {
+          "error_type": "UNNATURAL_PAUSE",
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0
+        },
+        "MISSING_WORD": {
+          "error_type": "MISSING_WORD",
+          "true_positives": 1,
+          "false_positives": 6,
+          "false_negatives": 0,
+          "precision": 0.143,
+          "recall": 1.0,
+          "f1_score": 0.25
+        },
+        "EXTRA_WORD": {
+          "error_type": "EXTRA_WORD",
+          "true_positives": 1,
+          "false_positives": 10,
+          "false_negatives": 0,
+          "precision": 0.091,
+          "recall": 1.0,
+          "f1_score": 0.167
+        },
+        "AUDIO_TOO_QUIET": {
+          "error_type": "AUDIO_TOO_QUIET",
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 1,
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1_score": 0.0
+        }
+      },
+      "stratified_by_level": {
+        "native": {
+          "category_name": "native",
+          "sample_count": 4,
+          "pearson_r": 0.0095,
+          "spearman_rho": 0.0,
+          "mae": 16.75,
+          "rmse": 21.88,
+          "avg_human_score": 94.5,
+          "avg_ai_score": 77.75
+        },
+        "advanced_N2": {
+          "category_name": "advanced_N2",
+          "sample_count": 1,
+          "pearson_r": 0.0,
+          "spearman_rho": 0.0,
+          "mae": 1.0,
+          "rmse": 1.0,
+          "avg_human_score": 91.0,
+          "avg_ai_score": 90.0
+        },
+        "beginner_N5": {
+          "category_name": "beginner_N5",
+          "sample_count": 7,
+          "pearson_r": 0.1563,
+          "spearman_rho": 0.3929,
+          "mae": 22.714,
+          "rmse": 32.696,
+          "avg_human_score": 59.29,
+          "avg_ai_score": 64.29
+        },
+        "beginner_N4": {
+          "category_name": "beginner_N4",
+          "sample_count": 2,
+          "pearson_r": -1.0,
+          "spearman_rho": -1.0,
+          "mae": 37.0,
+          "rmse": 50.931,
+          "avg_human_score": 65.0,
+          "avg_ai_score": 28.0
+        },
+        "intermediate_N3": {
+          "category_name": "intermediate_N3",
+          "sample_count": 2,
+          "pearson_r": 1.0,
+          "spearman_rho": 1.0,
+          "mae": 37.5,
+          "rmse": 47.101,
+          "avg_human_score": 76.5,
+          "avg_ai_score": 48.0
+        }
+      },
+      "stratified_by_condition": {
+        "studio_clean": {
+          "category_name": "studio_clean",
+          "sample_count": 10,
+          "pearson_r": 0.4767,
+          "spearman_rho": 0.4061,
+          "mae": 15.6,
+          "rmse": 25.577,
+          "avg_human_score": 78.0,
+          "avg_ai_score": 67.8
+        },
+        "laptop_mic": {
+          "category_name": "laptop_mic",
+          "sample_count": 4,
+          "pearson_r": -0.0519,
+          "spearman_rho": 0.4,
+          "mae": 39.25,
+          "rmse": 48.21,
+          "avg_human_score": 66.75,
+          "avg_ai_score": 39.0
+        },
+        "noisy_room": {
+          "category_name": "noisy_room",
+          "sample_count": 1,
+          "pearson_r": 0.0,
+          "spearman_rho": 0.0,
+          "mae": 7.0,
+          "rmse": 7.0,
+          "avg_human_score": 90.0,
+          "avg_ai_score": 83.0
+        },
+        "whisper_quiet": {
+          "category_name": "whisper_quiet",
+          "sample_count": 1,
+          "pearson_r": 0.0,
+          "spearman_rho": 0.0,
+          "mae": 56.0,
+          "rmse": 56.0,
+          "avg_human_score": 30.0,
+          "avg_ai_score": 86.0
+        }
+      },
+      "stratified_by_cohort": {
+        "group_A_good": {
+          "category_name": "group_A_good",
+          "sample_count": 4,
+          "pearson_r": -0.1327,
+          "spearman_rho": -0.8,
+          "mae": 15.25,
+          "rmse": 21.604,
+          "avg_human_score": 94.75,
+          "avg_ai_score": 79.5
+        },
+        "group_B_general_error": {
+          "category_name": "group_B_general_error",
+          "sample_count": 3,
+          "pearson_r": 0.9346,
+          "spearman_rho": 1.0,
+          "mae": 5.667,
+          "rmse": 8.737,
+          "avg_human_score": 54.33,
+          "avg_ai_score": 58.67
+        },
+        "group_C_vietnamese_transfer": {
+          "category_name": "group_C_vietnamese_transfer",
+          "sample_count": 5,
+          "pearson_r": 0.3611,
+          "spearman_rho": 0.7,
+          "mae": 33.2,
+          "rmse": 43.308,
+          "avg_human_score": 69.0,
+          "avg_ai_score": 48.6
+        },
+        "group_D_acoustic_condition": {
+          "category_name": "group_D_acoustic_condition",
+          "sample_count": 4,
+          "pearson_r": -0.1316,
+          "spearman_rho": 0.0,
+          "mae": 33.0,
+          "rmse": 43.445,
+          "avg_human_score": 70.0,
+          "avg_ai_score": 66.5
+        }
+      },
+      "inter_annotator_agreement": {
+        "average_pairwise_pearson": 0.997,
+        "average_absolute_difference": 1.29,
+        "expert_count": 3,
+        "agreement_level": "high"
+      }
+    }
+  },
+  {
+    "metadata": {
+      "model_version": "BORU-ZIPA-Whisper-v1.4",
+      "dataset_version": "BORU-JaVi-Bench-v1.0",
+      "score_version": "v4.0-calibrated",
+      "timestamp": "2026-11-25T12:32:29.679498",
+      "processing_time_total_sec": 18.47,
+      "latency_avg_ms": 1154.0,
+      "latency_p95_ms": 1607.0,
+      "ram_usage_mb": 380.0,
+      "vram_usage_mb": 0.0,
+      "is_regression": false,
+      "regression_warnings": []
+    },
+    "report": {
+      "dataset_version": "1.0.0",
+      "total_samples": 16,
+      "overall_pearson_r": 0.9994,
+      "overall_spearman_rho": 0.9618,
+      "overall_mae": 0.688,
+      "overall_rmse": 0.901,
+      "phoneme_error_rate": 37.45,
+      "word_error_rate": 23.95,
+      "expected_calibration_error": 0.0938,
+      "error_detection_metrics": {
+        "LONG_VOWEL": {
+          "error_type": "LONG_VOWEL",
+          "true_positives": 0,
+          "false_positives": 1,
+          "false_negatives": 0,
+          "precision": 0.0,
+          "recall": 1.0,
+          "f1_score": 0.0
+        },
+        "SOKUON": {
+          "error_type": "SOKUON",
+          "true_positives": 0,
+          "false_positives": 3,
+          "false_negatives": 0,
+          "precision": 0.0,
+          "recall": 1.0,
+          "f1_score": 0.0
+        },
+        "HATSUON": {
+          "error_type": "HATSUON",
+          "true_positives": 0,
+          "false_positives": 3,
+          "false_negatives": 0,
+          "precision": 0.0,
+          "recall": 1.0,
+          "f1_score": 0.0
+        },
+        "PITCH_ACCENT": {
+          "error_type": "PITCH_ACCENT",
+          "true_positives": 0,
+          "false_positives": 10,
+          "false_negatives": 0,
+          "precision": 0.0,
+          "recall": 1.0,
+          "f1_score": 0.0
+        },
+        "FLAT_PITCH": {
+          "error_type": "FLAT_PITCH",
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0
+        },
+        "CONSONANT_ERROR": {
+          "error_type": "CONSONANT_ERROR",
+          "true_positives": 1,
+          "false_positives": 2,
+          "false_negatives": 0,
+          "precision": 0.333,
+          "recall": 1.0,
+          "f1_score": 0.5
+        },
+        "RHYTHM_TOO_FAST": {
+          "error_type": "RHYTHM_TOO_FAST",
+          "true_positives": 0,
+          "false_positives": 14,
+          "false_negatives": 0,
+          "precision": 0.0,
+          "recall": 1.0,
+          "f1_score": 0.0
+        },
+        "UNNATURAL_PAUSE": {
+          "error_type": "UNNATURAL_PAUSE",
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0
+        },
+        "MISSING_WORD": {
+          "error_type": "MISSING_WORD",
+          "true_positives": 2,
+          "false_positives": 1,
+          "false_negatives": 0,
+          "precision": 0.667,
+          "recall": 1.0,
+          "f1_score": 0.8
+        },
+        "EXTRA_WORD": {
+          "error_type": "EXTRA_WORD",
+          "true_positives": 0,
+          "false_positives": 8,
+          "false_negatives": 0,
+          "precision": 0.0,
+          "recall": 1.0,
+          "f1_score": 0.0
+        },
+        "AUDIO_TOO_QUIET": {
+          "error_type": "AUDIO_TOO_QUIET",
+          "true_positives": 0,
+          "false_positives": 0,
+          "false_negatives": 0,
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1_score": 1.0
+        }
+      },
+      "stratified_by_level": {
+        "native": {
+          "category_name": "native",
+          "sample_count": 5,
+          "pearson_r": 0.9081,
+          "spearman_rho": 0.7,
+          "mae": 0.4,
+          "rmse": 0.632,
+          "avg_human_score": 86.6,
+          "avg_ai_score": 86.2
+        },
+        "beginner_N5": {
+          "category_name": "beginner_N5",
+          "sample_count": 5,
+          "pearson_r": 1.0,
+          "spearman_rho": 1.0,
+          "mae": 1.2,
+          "rmse": 1.265,
+          "avg_human_score": 69.2,
+          "avg_ai_score": 69.2
+        },
+        "beginner_N4": {
+          "category_name": "beginner_N4",
+          "sample_count": 2,
+          "pearson_r": 1.0,
+          "spearman_rho": 1.0,
+          "mae": 0.5,
+          "rmse": 0.707,
+          "avg_human_score": 78.0,
+          "avg_ai_score": 78.5
+        },
+        "advanced_N2": {
+          "category_name": "advanced_N2",
+          "sample_count": 1,
+          "pearson_r": 0.0,
+          "spearman_rho": 0.0,
+          "mae": 0.0,
+          "rmse": 0.0,
+          "avg_human_score": 91.0,
+          "avg_ai_score": 91.0
+        },
+        "intermediate_N3": {
+          "category_name": "intermediate_N3",
+          "sample_count": 3,
+          "pearson_r": 0.982,
+          "spearman_rho": 1.0,
+          "mae": 0.667,
+          "rmse": 0.816,
+          "avg_human_score": 89.0,
+          "avg_ai_score": 89.67
+        }
+      },
+      "stratified_by_condition": {
+        "studio_clean": {
+          "category_name": "studio_clean",
+          "sample_count": 16,
+          "pearson_r": 0.9994,
+          "spearman_rho": 0.9618,
+          "mae": 0.688,
+          "rmse": 0.901,
+          "avg_human_score": 80.81,
+          "avg_ai_score": 80.88
+        }
+      },
+      "stratified_by_cohort": {
+        "group_A_good": {
+          "category_name": "group_A_good",
+          "sample_count": 4,
+          "pearson_r": 0.8165,
+          "spearman_rho": 0.4,
+          "mae": 0.25,
+          "rmse": 0.5,
+          "avg_human_score": 87.0,
+          "avg_ai_score": 86.75
+        },
+        "group_B_general_error": {
+          "category_name": "group_B_general_error",
+          "sample_count": 3,
+          "pearson_r": 0.9998,
+          "spearman_rho": 1.0,
+          "mae": 1.0,
+          "rmse": 1.291,
+          "avg_human_score": 47.0,
+          "avg_ai_score": 46.0
+        },
+        "group_C_vietnamese_transfer": {
+          "category_name": "group_C_vietnamese_transfer",
+          "sample_count": 5,
+          "pearson_r": 0.7906,
+          "spearman_rho": 0.4,
+          "mae": 0.8,
+          "rmse": 0.894,
+          "avg_human_score": 90.0,
+          "avg_ai_score": 90.8
+        },
+        "group_D_acoustic_condition": {
+          "category_name": "group_D_acoustic_condition",
+          "sample_count": 4,
+          "pearson_r": 0.9991,
+          "spearman_rho": 1.0,
+          "mae": 0.75,
+          "rmse": 0.866,
+          "avg_human_score": 88.5,
+          "avg_ai_score": 88.75
+        }
+      },
+      "inter_annotator_agreement": {
+        "average_pairwise_pearson": 0.9997,
+        "average_absolute_difference": 1.12,
+        "expert_count": 3,
+        "agreement_level": "high"
+      }
+    }
+  }
+]

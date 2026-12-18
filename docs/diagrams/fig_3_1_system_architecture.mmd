@@ -1,0 +1,39 @@
+flowchart TB
+    subgraph CLIENT["TẦNG GIAO DIỆN ĐA NỀN TẢNG (React Native 0.81 / Expo SDK 54 / TypeScript)"]
+        UI_SCREENS["Hệ thống Màn hình Học tập & Gamification\nWorldMapScreen • IslandChapterMapScreen • VideoShadowingScreen\nAISpeakingQuestScreen • PhrasebookScreen • QuestsScreen • AchievementsScreen"]
+        CTX["Quản lý Trạng thái & Giao diện 4 Mùa\nAuthContext • GamificationContext • ThemeContext • WakeWordContext"]
+        VRM_HOST["Đồ họa Nhân vật 3D Đơn phiên bản\nPersistentVRMHost • chibi_3d_viewer.html\nThree.js 0.166 + @pixiv/three-vrm 3.3 (Amai & Mika Lip-Sync)"]
+        MEDIA_IO["Thu phát Âm thanh & Video\nexpo-av • Web Audio API • expo-speech • HighlighterSentenceText"]
+    end
+
+    subgraph BACKEND["TẦNG MÁY CHỦ NGHIỆP VỤ FASTAPI (Python 3.11+ • Port 8000)"]
+        API_ROUTERS["10 Nhóm Cổng RESTful API (/api/v1/*)\nauth • journey • lessons • speaking • ai-speaking\nroleplay • vocabulary • quests • gamification • benchmark"]
+        PRON_ENGINE["PronunciationEngine (Chấm phát âm 2 tầng song song trên CPU)\nAudioPreprocessor (16kHz PCM) -> ThreadPoolExecutor:\n1. SpeechRecognizer (Faster-Whisper CTranslate2)\n2. PronunciationScorer (Pronunciada ZIPA ONNX)\n-> TextAudioAligner (SudachiPy) -> JapanesePhoneticAnalyzer (Praat F0 & nPVI)"]
+        BIZ_SERVICES["Tầng Dịch vụ Nghiệp vụ & Đường ống Học liệu\nAISpeakingService • GamificationService • MissionService\nLessonLoader • TimelineAligner • BenchmarkRunner"]
+    end
+
+    subgraph AUX_CLOUD["DỊCH VỤ AI BỔ TRỢ & ĐÁM MÂY CÓ BỘ NHỚ ĐỆM"]
+        AI_SRV["Máy chủ AI Bổ trợ (ai_server • Port 8001)\nHội thoại trợ lý & Tổng hợp giọng nói TTS dự phòng"]
+        GEMINI["Google Gemini LLM API\n(gemini-2.5-flash • Đối thoại tự do sau Rule-based Fast-path)"]
+        MAZII_TTS["Từ điển Mazii API & Giọng đọc Edge-TTS / gTTS\n(Tra cứu từ vựng, Hán tự, ví dụ & phát âm tiếng Nhật)"]
+    end
+
+    subgraph STORAGE["TẦNG LƯU TRỮ DỮ LIỆU & TỆP TĨNH"]
+        SQLITE[("SQLite 3 (learn_speak.db • Chế độ WAL)\nSQLAlchemy 2.0 Async ORM + aiosqlite\n33 bảng dữ liệu (5 phân hệ) + word_dictionary_cache")]
+        STATIC_FS[("Kho Tệp Tĩnh & Kiểm Chuẩn\n/static (uploads/video, audio) • /models (.vrm) • /animations\nBORU-JaVi-Bench-v1.0 (dataset.json, regression_history.json)")]
+    end
+
+    UI_SCREENS <--> CTX
+    UI_SCREENS <--> VRM_HOST
+    UI_SCREENS <--> MEDIA_IO
+    UI_SCREENS <-->|"HTTP REST / JSON + JWT + Multipart Audio"| API_ROUTERS
+    VRM_HOST <-->|"Tải mô hình .vrm & hoạt ảnh"| STATIC_FS
+    MEDIA_IO <-->|"Phát luồng Video / Audio bài học"| STATIC_FS
+    API_ROUTERS --> PRON_ENGINE
+    API_ROUTERS --> BIZ_SERVICES
+    BIZ_SERVICES <-->|"Async SQL (aiosqlite)"| SQLITE
+    PRON_ENGINE -->|"Lưu UserSpeakingRecord"| SQLITE
+    BIZ_SERVICES <-->|"Hội thoại mở rộng"| GEMINI
+    BIZ_SERVICES <-->|"Tra từ khi Cache Miss"| MAZII_TTS
+    BIZ_SERVICES <-->|"Đồng bộ trợ lý & TTS"| AI_SRV
+    BIZ_SERVICES <-->|"Đọc/ghi học liệu & Benchmark"| STATIC_FS

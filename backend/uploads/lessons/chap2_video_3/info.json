@@ -1,0 +1,93 @@
+{
+  "node_id": 14,
+  "title": "Vào quán Cafe: Báo số người và nhận bàn",
+  "scenario_context": "Ba người gặp nhau trước quán cafe, bước vào cửa và báo số lượng người với nhân viên phục vụ.",
+  "difficulty": "N5",
+  "duration_seconds": 16,
+  "sentences": [
+    {
+      "order_index": 1,
+      "speaker": "Aoi",
+      "japanese_text": "こんにちは。",
+      "furigana_text": "こんにちは。",
+      "romaji_text": "Konnichiwa.",
+      "vietnamese_text": "Xin chào.",
+      "grammar_tip": "Lời chào buổi chiều khi gặp nhau.",
+      "audio_file": "audio_1.mp3",
+      "start_time": 0.5,
+      "end_time": 1.4
+    },
+    {
+      "order_index": 2,
+      "speaker": "Yuki",
+      "japanese_text": "こんにちは、田中さん。",
+      "furigana_text": "こんにちは、たなかさん。",
+      "romaji_text": "Konnichiwa, Tanaka-san.",
+      "vietnamese_text": "Chào anh Tanaka ạ.",
+      "grammar_tip": "Chào kèm tên đối phương giúp câu nói thân thiện hơn.",
+      "audio_file": "audio_2.mp3",
+      "start_time": 1.7,
+      "end_time": 3.6
+    },
+    {
+      "order_index": 3,
+      "speaker": "Tanaka",
+      "japanese_text": "こんにちは。",
+      "furigana_text": "こんにちは。",
+      "romaji_text": "Konnichiwa.",
+      "vietnamese_text": "Chào hai em.",
+      "grammar_tip": "Đáp lại lời chào.",
+      "audio_file": "audio_3.mp3",
+      "start_time": 3.9,
+      "end_time": 5.8
+    },
+    {
+      "order_index": 4,
+      "speaker": "Nhân viên",
+      "japanese_text": "いらっしゃいませ！",
+      "furigana_text": "いらっしゃいませ！",
+      "romaji_text": "Irasshaimase!",
+      "vietnamese_text": "Xin kính chào quý khách!",
+      "grammar_tip": "Câu chào đặc trưng tại mọi quán ăn, cửa hàng ở Nhật.",
+      "audio_file": "audio_4.mp3",
+      "start_time": 6.1,
+      "end_time": 7.3
+    },
+    {
+      "order_index": 5,
+      "speaker": "Tanaka",
+      "japanese_text": "こんにちは、3人です。",
+      "furigana_text": "こんにちは、さんにんです。",
+      "romaji_text": "Konnichiwa, sannin desu.",
+      "vietnamese_text": "Xin chào, chúng tôi đi 3 người ạ.",
+      "grammar_tip": "Cách báo số người vào quán: '[Số người] + です'.",
+      "audio_file": "audio_5.mp3",
+      "start_time": 7.6,
+      "end_time": 9.5
+    },
+    {
+      "order_index": 6,
+      "speaker": "Nhân viên",
+      "japanese_text": "はい、こちらへどうぞ。",
+      "furigana_text": "はい、こちらへどうぞ。",
+      "romaji_text": "Hai, kochira e douzo.",
+      "vietnamese_text": "Vâng, mời quý khách đi lối này ạ.",
+      "grammar_tip": "Câu dẫn bàn cực kỳ phổ biến khi vào nhà hàng Nhật.",
+      "audio_file": "audio_6.mp3",
+      "start_time": 9.8,
+      "end_time": 11.7
+    },
+    {
+      "order_index": 7,
+      "speaker": "Tanaka",
+      "japanese_text": "ありがとうございます。",
+      "furigana_text": "ありがとうございます。",
+      "romaji_text": "Arigatou gozaimasu.",
+      "vietnamese_text": "Cảm ơn ạ.",
+      "grammar_tip": "Cảm ơn lịch sự với nhân viên phục vụ.",
+      "audio_file": "audio_7.mp3",
+      "start_time": 12.0,
+      "end_time": 13.8
+    }
+  ]
+}

@@ -1,0 +1,29 @@
+# Secrets & local environments (NEVER include in Docker image)
+.env
+backend/.env
+frontend/.env
+**/.env.*
+
+# Virtualenvs & Node dependencies
+backend/.venv
+backend/venv
+backend/__pycache__
+**/__pycache__
+**/*.pyc
+frontend/node_modules
+frontend/.expo
+frontend/public
+frontend/src
+frontend/assets
+frontend/scripts
+
+# Dev docs, tests & git
+.git
+.gitignore
+docs
+hf_space_bundle
+backend/tests
+backend/uploads/tts_cache
+backend/uploads/audio/*.m4a
+backend/uploads/audio/*.webm
+backend/uploads/user_*.m4a
