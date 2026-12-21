@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎌 LearnSpeak AI - Ứng Dụng Luyện Nói Tiếng Nhật Bằng Video & AI
 
 Dự án Đồ Án Tốt Nghiệp: Ứng dụng hỗ trợ người học luyện phát âm, phản xạ và giao tiếp tiếng Nhật tự nhiên thông qua **Video hội thoại thực tế**, **Luyện Shadowing từng câu có AI chấm điểm**, và **AI Roleplay theo tình huống**.
@@ -97,3 +98,6 @@ Trình duyệt sẽ tự động mở giao diện ứng dụng tại `http://loc
 6. **Cá Nhân Hóa (Profile):**
    - Thiết lập mục tiêu giao tiếp (Hằng ngày, Quán ăn, Du lịch, Công sở).
    - Chọn trình độ phản xạ hiện tại.
+=======
+# SpeakingJapan
+>>>>>>> 195ed51d70240a5e290f94303ef9a3c78a0ad2d4
